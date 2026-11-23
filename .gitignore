@@ -82,6 +82,7 @@ desktop.ini
 # Build Outputs
 # ==============================
 *.spec
+!main.spec
 *.manifest
 *.exe
 *.app/
