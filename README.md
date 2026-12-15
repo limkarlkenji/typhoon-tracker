@@ -1,4 +1,6 @@
-Building the Executable (Windows)
+![](track.gif)
+
+# Building the Executable (Windows)
 
 Run the following command in PowerShell from the src directory:
 
